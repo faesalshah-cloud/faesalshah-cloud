@@ -37,6 +37,17 @@ My portfolio explores how financial expertise, business intelligence and AI-assi
 
 All demonstrations use synthetic data. They illustrate analytical methods, not actual client results or independently certified financial models.
 
+### Featured project: Hotel Integrated Financial Model
+
+A five-year, driver-based integrated financial model for a four-property hotel portfolio (FY28-FY32), built in Excel and independently calculated in Python.
+
+- Integrated three-statement and DCF modelling with base, upside and downside scenarios.
+- Excel-to-Python reconciliation, stress tests and control tests.
+- Includes documented methodology, assumptions and scenario outputs.
+- Synthetic data only. Downside analysis highlights DSCR covenant pressure and revolver requirements; terminal value is a key valuation sensitivity.
+
+[Explore the Hotel Integrated Financial Model repository](https://github.com/faesalshah-cloud/Hotel_integrated_financial_model)
+
 ## Expertise
 
 | Finance | Analytics & technology | Business processes |
