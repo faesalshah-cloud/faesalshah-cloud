@@ -1,94 +1,108 @@
 <div align="center">
 
 # Shah Faisal
-### Finance & Analytics
+### Finance Business Analyst | Financial Modelling | FP&A | Business Intelligence
 
-**Turning financial complexity into business clarity.**
+**Turning financial complexity into clear, decision-ready insight.**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore%20my%20work-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://faesalshah-cloud.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahfaisal11/)
+[![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faesalshah-cloud?tab=repositories)
 
 </div>
 
-## Professional profile
+## About
 
-Finance Business Analyst with 15+ years of professional experience across finance, business operations and analytics. Currently at Baseel Partners, I focus on budgeting, forecasting, scenario modelling, performance reporting and finance process improvement.
+Finance Business Analyst with 15+ years of experience across finance, business operations and technology. Currently with **Baseel Partners**, working across financial planning, budgeting, forecasting, scenario modelling, performance reporting, stakeholder insights and process improvement.
 
-My portfolio explores how financial expertise, business intelligence and AI-assisted automation can support better business decisions.
+I build practical finance and analytics solutions that connect sound financial logic with clear reporting and useful technology. My work spans financial models, FP&A tools, finance operations analytics and AI-assisted reporting.
 
-<div align="center">
+## Featured work
 
-| Professional experience | Finance projects | Live applications | Public project repositories |
-| :---: | :---: | :---: | :---: |
-| **15+ years** | **46** | **6** | **6** |
+### 1. Hotel Integrated Financial Model
 
-</div>
+**Five-year integrated model | Four-property hotel portfolio | FY28-FY32**
+
+A driver-based Excel model supported by an independent Python calculation engine.
+
+- Integrated income statement, balance sheet, cash flow and DCF valuation.
+- Base, upside and downside operating scenarios.
+- Excel-to-Python reconciliation, stress tests and model control tests.
+- Debt capacity, DSCR covenant analysis and revolver requirements.
+- Documented assumptions, methodology and scenario outputs.
+
+[View repository](https://github.com/faesalshah-cloud/Hotel_integrated_financial_model)
+
+<sub>All model inputs are synthetic and are provided for demonstration and analytical purposes.</sub>
+
+### 2. FinSight Enterprise
+
+**Integrated financial intelligence platform | In development**
+
+An evolving platform concept connecting FP&A, treasury, corporate finance, finance operations, risk and controls, management reporting and AI-assisted analytics.
+
+- Technology foundation: React, TypeScript, FastAPI, PostgreSQL and Docker.
+- Engineering priorities include dependency security, identity architecture and tenant isolation.
+- Planned capabilities include role-based access, audit logging and integrated financial modules.
+
+The project remains under development. No public production release or completed security certification is claimed.
+
+[View project repository](https://github.com/faesalshah-cloud/FinSight_Enterprise)
 
 ## Finance & analytics portfolio
 
-| Studio | Projects | Focus | Explore |
-|---|---:|---|---|
-| Financial Modelling | 12 | Three-statement models, DCF, scenarios | [Code](https://github.com/faesalshah-cloud/Financial_Modelling) · [Live app](https://shah-financial-modelling.streamlit.app/) |
-| FP&A Analytics | 7 | Budgeting, rolling forecasts, variance analysis | [Code](https://github.com/faesalshah-cloud/FPNA_Analytics) · [Live app](https://shah-fpna-analytics.streamlit.app/) |
-| Finance Process Intelligence | 7 | P2P, O2C, reconciliation, working capital | [Code](https://github.com/faesalshah-cloud/Finance_Process_Analytics) · [Live app](https://shah-finance-process.streamlit.app/) |
-| Corporate Finance | 7 | M&A, LBO, valuation, capital allocation | [Code](https://github.com/faesalshah-cloud/Corporate_Finance) · [Live app](https://shah-corporate-finance.streamlit.app/) |
-| AI Finance Intelligence | 5 | MIS, anomaly detection, invoice review | [Code](https://github.com/faesalshah-cloud/AI_Finance_Automation) · [Live app](https://shah-ai-finance.streamlit.app/) |
-| Infrastructure Finance | 8 | Project IRR, NPV, DSCR, sensitivities | [Code](https://github.com/faesalshah-cloud/Infrastructure_Project_Finance) · [Live app](https://shah-infrastructure-finance.streamlit.app/) |
-
-All demonstrations use synthetic data. They illustrate analytical methods, not actual client results or independently certified financial models.
-
-### Featured project: Hotel Integrated Financial Model
-
-A five-year, driver-based integrated financial model for a four-property hotel portfolio (FY28-FY32), built in Excel and independently calculated in Python.
-
-- Integrated three-statement and DCF modelling with base, upside and downside scenarios.
-- Excel-to-Python reconciliation, stress tests and control tests.
-- Includes documented methodology, assumptions and scenario outputs.
-- Synthetic data only. Downside analysis highlights DSCR covenant pressure and revolver requirements; terminal value is a key valuation sensitivity.
-
-[Explore the Hotel Integrated Financial Model repository](https://github.com/faesalshah-cloud/Hotel_integrated_financial_model)
-
-## Expertise
-
-| Finance | Analytics & technology | Business processes |
+| Area | What I build | Projects |
 |---|---|---|
-| FP&A, budgeting, forecasting | Power BI, Excel, SQL | Business analysis |
-| Financial modelling and valuation | Python, pandas, Streamlit | P2P, O2C, R2R |
-| Management reporting and KPIs | Data visualisation and automation | Process improvement |
-| Corporate and project finance | AI-assisted reporting | Financial controls |
+| Financial Modelling | Three-statement models, DCF, scenario analysis | [Financial Modelling](https://github.com/faesalshah-cloud/Financial_Modelling) |
+| FP&A | Budgets, rolling forecasts, variance analysis and KPI reporting | [FP&A Analytics](https://github.com/faesalshah-cloud/FPNA_Analytics) |
+| Finance Operations | P2P, O2C, reconciliations and working-capital analysis | [Finance Process Analytics](https://github.com/faesalshah-cloud/Finance_Process_Analytics) |
+| Corporate Finance | Valuation, M&A, LBO and capital allocation | [Corporate Finance](https://github.com/faesalshah-cloud/Corporate_Finance) |
+| AI & Automation | MIS reporting, anomaly detection and invoice review | [AI Finance Automation](https://github.com/faesalshah-cloud/AI_Finance_Automation) |
+| Infrastructure Finance | Project IRR, NPV, DSCR and sensitivity analysis | [Infrastructure Project Finance](https://github.com/faesalshah-cloud/Infrastructure_Project_Finance) |
+| Excel Solutions | Spreadsheet-based finance tools and analysis | [Excel Finance Studio](https://github.com/faesalshah-cloud/Excel_Finance_Studio) |
 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
+Explore the [live finance applications](https://faesalshah-cloud.github.io/) and [all repositories](https://github.com/faesalshah-cloud?tab=repositories).
 
-## Flagship initiative: FinSight Enterprise
+## Core capabilities
 
-**An integrated financial intelligence platform | In development**
-
-Designed to unify financial planning, treasury, corporate finance, finance operations, risk and controls, management reporting and AI-assisted analytics.
-
-- Foundation: React, TypeScript, FastAPI, PostgreSQL and Docker.
-- Current focus: dependency security remediation and identity/organisation architecture.
-- Planned capabilities: authentication, role-based access, tenant isolation, audit logging and integrated financial modules.
-
-The foundation has passed functional CI and local acceptance checks. Security remediation and subsequent modules remain under development. The repository is private; no public production release is claimed.
-
-## Engineering approach
-
-Reproducible synthetic datasets, documented financial assumptions, automated regression tests, dashboard smoke tests and dependency vulnerability scanning. I aim to make financial analysis transparent, reviewable and useful for decision-making.
-
-## Connect
-
-I welcome discussions about FP&A, financial modelling, business intelligence, finance transformation and AI-assisted financial solutions.
-
-**[Professional website](https://faesalshah-cloud.github.io/) · [LinkedIn](https://www.linkedin.com/in/shahfaisal11/) · [GitHub repositories](https://github.com/faesalshah-cloud?tab=repositories)**
-
----
+| Finance & business | Data & technology | Process & control |
+|---|---|---|
+| FP&A, budgeting and forecasting | Power BI and Excel | P2P, O2C and R2R |
+| Financial modelling and valuation | Python, pandas and SQL | Business analysis |
+| Management reporting and KPIs | Streamlit and automation | Financial controls |
+| Corporate and project finance | AI-assisted reporting | Process improvement |
 
 <div align="center">
 
-**Shah Faisal | Finance & Analytics**
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+</div>
+
+## How I approach projects
+
+- **Financial integrity:** traceable assumptions, transparent calculations and sensible checks.
+- **Reproducibility:** documented inputs, repeatable workflows and version-controlled changes.
+- **Validation:** automated tests, reconciliations and scenario-based review where appropriate.
+- **Decision usefulness:** clear outputs that help stakeholders understand performance, risk and trade-offs.
+
+Demonstration projects use synthetic data unless explicitly stated otherwise. They are not representations of client financial information or independent audit/certification opinions.
+
+## Connect
+
+I welcome professional conversations about FP&A, financial modelling, business intelligence, finance transformation and technology-enabled finance.
+
+- **Portfolio:** [faesalshah-cloud.github.io](https://faesalshah-cloud.github.io/)
+- **LinkedIn:** [linkedin.com/in/shahfaisal11](https://www.linkedin.com/in/shahfaisal11/)
+- **GitHub:** [github.com/faesalshah-cloud](https://github.com/faesalshah-cloud)
+
+<div align="center">
+
+**Shah Faisal | Finance, Analytics & Technology**
 
 </div>
